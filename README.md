@@ -6,6 +6,8 @@ Paste a how-to reel and say **"watch this and build what it teaches"**. Claude w
 
 **[⬇️ Download reel-lessons.zip](https://github.com/shannonmcgivney/reel-lessons/releases/latest/download/reel-lessons.zip)**
 
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
+
 Most people save how-to reels and never use them. The useful part is often only on screen (a command, a setting, a number), and the reel usually ends by selling something: a plugin, a course, "comment WORD for the link". This skill keeps the idea, checks it, and builds it with tools you can see, instead of installing whatever the comments hand out.
 
 ## The steps
