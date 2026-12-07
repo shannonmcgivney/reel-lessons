@@ -16,7 +16,7 @@ Most people save how-to reels and never use them. The useful part is often only 
 |---|---|
 | **1. Watch** | Reads the transcript and looks at every key frame. If the video won't download, it stops and asks for the file or a transcript instead of guessing |
 | **2. Lessons** | Lists each concrete action, and keeps the idea apart from the product being sold |
-| **3. Fact-check** | Checks numbers, "free" and "one command" claims against the official docs or repo |
+| **3. Fact-check** | Checks numbers, "free" and "one command" claims against the official docs or repo, traces on-screen source labels, checks the repo is still maintained and who is behind it, and reads the platform's own rules. For AI news roundups, gives each tool one line and reads the on-screen cards, which can contradict the voiceover |
 | **4. Check your skills** | Updates a skill you already have instead of adding a near-copy |
 | **5. Build** | New or changed skills through Anthropic's skill-creator, fitted to your work. Asks before anything that costs money, posts, signs in or runs on a schedule |
 | **6. Log** | Adds the source and results to your notes file, if you keep one |
